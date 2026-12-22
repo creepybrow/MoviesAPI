@@ -44,6 +44,7 @@ const genreFilter = document.querySelector(".genre-filter");
 
 //Functions
 async function getMovies(searchTerm){
+
     
     const url = `/api/movies?search=${encodeURIComponent(searchTerm)}`;
     
@@ -53,7 +54,7 @@ async function getMovies(searchTerm){
     resultsContainer.textContent = "";
 
     if(!data.Search){
-        resultsContainer.textContent = "No movies found";
+        resultsContainer.textContent = data.Error || "No movies found";
         return;
     }
     
