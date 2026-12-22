@@ -43,6 +43,7 @@ const server = http.createServer(async function(request, response){
     response.setHeader("Content-Type", "application/json");
     response.end(JSON.stringify(data));
 });
+const PORT = process.env.PORT || 3000;
 
 server.listen(3000, "127.0.0.1", function(){
     console.log("Server running at http://127.0.0.1:3000");
