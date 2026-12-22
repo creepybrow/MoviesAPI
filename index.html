@@ -10,19 +10,23 @@
   <body>
     <h1>Movie Search</h1>
 
-    <input class="search-input" type="text" placeholder="Search movies..." />
-    <button class="movie-button">Search</button>
-    <select class="sort-select">
-      <option value="">Sort by</option>
-      <option value="newest">Newest to Oldest</option>
-      <option value="oldest">Oldest to Newest</option>
-    </select>
-    <select class="genre-filter">
-      <option value="">All Genres</option>
-      <option value="Action">Action</option>
-      <option value="Horror">Horror</option>
-    </select>
-
+    <form class="search-form">
+      <input class="search-input" type="text" placeholder="Search movies..." />
+      <button class="movie-button">Search</button>
+    </form>
+    <div class="filter-container">
+      <select class="sort-select">
+        <option value="">Sort by</option>
+        <option value="newest">Newest to Oldest</option>
+        <option value="oldest">Oldest to Newest</option>
+      </select>
+      <select class="type-filter">
+        <option value="">All Results</option>
+        <option value="movie">Movies</option>
+        <option value="series">TV Series</option>
+        <option value="game">Games</option>
+      </select>
+    </div>
     <div class="movie-results"></div>
   </body>
 </html>

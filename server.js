@@ -46,5 +46,5 @@ const server = http.createServer(async function(request, response){
 const PORT = process.env.PORT || 3000;
 
 server.listen(PORT, "0.0.0.0", function(){
-    console.log(`Server running at port ${PORT}`);
+    console.log(`Server running at http://127.0.0.1:${PORT}`);
 });
